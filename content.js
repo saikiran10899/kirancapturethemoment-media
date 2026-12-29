@@ -519,6 +519,239 @@ window.PORTFOLIO = {
      "id": "EkoYdvMAuv4",
      "thumb": "https://i.ytimg.com/vi/EkoYdvMAuv4/maxresdefault.jpg"
     }
+   ],
+   "folders": [
+    {
+     "name": "Vamshi Pre-Wedding",
+     "slug": "pre-wedding/vamshi-pre-wedding",
+     "cover": "media/pre-wedding/vamshi-pre-wedding/cover.jpg",
+     "items": [
+      {
+       "type": "photo",
+       "title": "01 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/01-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/01-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "02 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/02-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/02-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "03 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/03-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/03-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "04 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/04-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/04-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "05 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/05-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/05-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "06 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/06-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/06-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "07 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/07-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/07-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "08 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/08-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/08-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "09 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/09-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/09-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "10 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/10-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/10-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "11 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/11-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/11-vamshi-pre-wedding-thumb.jpg",
+       "w": 1518,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "12 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/12-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/12-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "13 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/13-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/13-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "14 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/14-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/14-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "15 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/15-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/15-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "16 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/16-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/16-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "17 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/17-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/17-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "18 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/18-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/18-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "19 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/19-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/19-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "20 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/20-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/20-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "21 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/21-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/21-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1576
+      },
+      {
+       "type": "photo",
+       "title": "22 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/22-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/22-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "23 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/23-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/23-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "24 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/24-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/24-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "25 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/25-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/25-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "26 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/26-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/26-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "27 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/27-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/27-vamshi-pre-wedding-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "28 Vamshi Pre-Wedding",
+       "src": "media/pre-wedding/vamshi-pre-wedding/28-vamshi-pre-wedding.jpg",
+       "thumb": "media/pre-wedding/vamshi-pre-wedding/28-vamshi-pre-wedding-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      }
+     ]
+    }
    ]
   },
   {
