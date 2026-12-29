@@ -236,6 +236,239 @@ window.PORTFOLIO = {
      "id": "LqPbI3gqDQc",
      "thumb": "https://i.ytimg.com/vi/LqPbI3gqDQc/maxresdefault.jpg"
     }
+   ],
+   "folders": [
+    {
+     "name": "Mithula Haldi Photos",
+     "slug": "haldi/mithula-haldi-photos",
+     "cover": "media/haldi/mithula-haldi-photos/cover.jpg",
+     "items": [
+      {
+       "type": "photo",
+       "title": "01 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/01-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/01-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "02 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/02-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/02-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "03 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/03-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/03-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "04 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/04-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/04-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "05 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/05-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/05-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "06 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/06-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/06-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "07 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/07-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/07-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "08 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/08-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/08-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "09 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/09-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/09-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1500
+      },
+      {
+       "type": "photo",
+       "title": "10 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/10-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/10-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "11 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/11-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/11-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "12 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/12-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/12-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "13 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/13-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/13-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "14 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/14-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/14-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "15 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/15-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/15-mithula-haldi-thumb.jpg",
+       "w": 1536,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "16 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/16-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/16-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "17 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/17-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/17-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "18 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/18-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/18-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "19 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/19-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/19-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "20 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/20-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/20-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "21 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/21-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/21-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "22 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/22-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/22-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "23 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/23-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/23-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "24 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/24-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/24-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "25 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/25-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/25-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "26 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/26-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/26-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "27 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/27-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/27-mithula-haldi-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "28 Mithula Haldi",
+       "src": "media/haldi/mithula-haldi-photos/28-mithula-haldi.jpg",
+       "thumb": "media/haldi/mithula-haldi-photos/28-mithula-haldi-thumb.jpg",
+       "w": 2400,
+       "h": 1470
+      }
+     ]
+    }
    ]
   },
   {
