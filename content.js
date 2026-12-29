@@ -558,6 +558,253 @@ window.PORTFOLIO = {
      ]
     },
     {
+     "name": "Rana & Veena Wedding",
+     "slug": "photos/rana-veena-wedding",
+     "cover": "media/photos/rana-veena-wedding/cover.jpg",
+     "items": [
+      {
+       "type": "photo",
+       "title": "01 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/01-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/01-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "02 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/02-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/02-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "03 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/03-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/03-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "04 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/04-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/04-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "05 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/05-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/05-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "06 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/06-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/06-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1527
+      },
+      {
+       "type": "photo",
+       "title": "07 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/07-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/07-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "08 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/08-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/08-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "09 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/09-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/09-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "10 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/10-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/10-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "11 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/11-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/11-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "12 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/12-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/12-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "13 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/13-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/13-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "14 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/14-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/14-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1800
+      },
+      {
+       "type": "photo",
+       "title": "15 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/15-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/15-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "16 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/16-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/16-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "17 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/17-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/17-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "18 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/18-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/18-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "19 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/19-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/19-rana-veena-thumb.jpg",
+       "w": 1546,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "20 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/20-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/20-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "21 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/21-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/21-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1598
+      },
+      {
+       "type": "photo",
+       "title": "22 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/22-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/22-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "23 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/23-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/23-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1800
+      },
+      {
+       "type": "photo",
+       "title": "24 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/24-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/24-rana-veena-thumb.jpg",
+       "w": 1800,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "25 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/25-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/25-rana-veena-thumb.jpg",
+       "w": 1800,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "26 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/26-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/26-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "27 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/27-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/27-rana-veena-thumb.jpg",
+       "w": 1800,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "28 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/28-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/28-rana-veena-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "29 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/29-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/29-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "30 Rana & Veena",
+       "src": "media/photos/rana-veena-wedding/30-rana-veena.jpg",
+       "thumb": "media/photos/rana-veena-wedding/30-rana-veena-thumb.jpg",
+       "w": 2400,
+       "h": 1800
+      }
+     ]
+    },
+    {
      "name": "Sai & Tejasri",
      "slug": "photos/sai-tejasri",
      "cover": "media/photos/sai-tejasri/01-thumb.jpg",
