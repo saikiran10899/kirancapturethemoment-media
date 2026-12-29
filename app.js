@@ -7,10 +7,12 @@
   var ROOT = window.ASSET_ROOT || "";
   function at(p) { return p && ROOT && !/^https?:/.test(p) ? ROOT + p : p; }
   ["logo", "hero_image", "hero_video", "intro_video", "about_photo"].forEach(function (k) { S[k] = at(S[k]); });
-  data.categories.forEach(function (c) {
+  function prepare(c) {
     c.cover = at(c.cover);
     c.items.forEach(function (it) { it.src = at(it.src); it.thumb = at(it.thumb); });
-  });
+    (c.folders || []).forEach(function (f) { f.parent = c; prepare(f); });
+  }
+  data.categories.forEach(prepare);
   var app = document.getElementById("app");
 
   function esc(s) {
@@ -20,7 +22,9 @@
   }
   function count(cat) {
     var v = 0, p = 0;
-    cat.items.forEach(function (it) { it.type === "photo" ? p++ : v++; });
+    [cat].concat(cat.folders || []).forEach(function (c) {
+      c.items.forEach(function (it) { it.type === "photo" ? p++ : v++; });
+    });
     var out = [];
     if (v) out.push(v + (v === 1 ? " film" : " films"));
     if (p) out.push(p + (p === 1 ? " photo" : " photos"));
@@ -65,13 +69,17 @@
       contactChips() + "</footer>";
   }
 
-  function renderHome() {
-    document.title = S.company_name || "Portfolio";
-    var tiles = data.categories.map(function (c) {
+  function tilesFor(list) {
+    return list.map(function (c) {
       return '<a class="tile" href="#/' + c.slug + '">' +
         '<img src="' + esc(c.cover) + '" alt="" loading="lazy">' +
         '<div class="tile-label"><strong>' + esc(c.name) + "</strong><small>" + count(c) + "</small></div></a>";
     }).join("");
+  }
+
+  function renderHome() {
+    document.title = S.company_name || "Portfolio";
+    var tiles = tilesFor(data.categories);
     app.innerHTML =
       '<header class="hero">' +
         (S.hero_image ? '<div class="hero-bg" style="background-image:url(\'' + esc(S.hero_image) + '\')"></div>' : "") +
@@ -123,8 +131,9 @@
         "</button>";
     }).join("");
     app.innerHTML =
-      '<nav class="topbar"><a class="back" href="#/">All work</a><a class="brand-small" href="#/">' + (S.logo ? '<img src="' + esc(S.logo) + '" alt="' + esc(S.company_name) + '">' : esc(S.company_name)) + "</a></nav>" +
+      '<nav class="topbar"><a class="back" href="#/' + (cat.parent ? cat.parent.slug : "") + '">' + (cat.parent ? esc(cat.parent.name) : "All work") + '</a><a class="brand-small" href="#/">' + (S.logo ? '<img src="' + esc(S.logo) + '" alt="' + esc(S.company_name) + '">' : esc(S.company_name)) + "</a></nav>" +
       '<div class="cat-head"><div class="eyebrow">' + count(cat) + "</div><h1>" + esc(cat.name) + "</h1></div>" +
+      (cat.folders ? '<div class="tiles sub">' + tilesFor(cat.folders) + "</div>" : "") +
       '<div class="grid' + (cat.items.every(function (it) { return it.type === "photo"; }) ? " masonry" : "") + '">' +
       cards + "</div>" +
       '<section class="cta-band"><h2>Love what you see?</h2><p>Tell us your date — we\'ll send availability and packages.</p>' + bookButton("Check your date") + "</section>" +
@@ -257,7 +266,10 @@
     closeViewer(true);
     var slug = location.hash.replace(/^#\/?/, "");
     if (slug === "book") return renderBook();
-    var cat = data.categories.filter(function (c) { return c.slug === slug; })[0];
+    var cat = null;
+    data.categories.forEach(function (c) {
+      [c].concat(c.folders || []).forEach(function (f) { if (f.slug === slug) cat = f; });
+    });
     if (cat) renderCategory(cat); else { renderHome(); window.scrollTo(0, 0); }
   }
 

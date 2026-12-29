@@ -214,8 +214,8 @@ window.PORTFOLIO = {
      "title": "Haldi Teaser",
      "src": "media/haldi/haldi-teaser.mp4",
      "thumb": "media/haldi/haldi-teaser-poster.jpg",
-     "w": 3840,
-     "h": 2160,
+     "w": 1920,
+     "h": 1080,
      "duration": 134
     },
     {
@@ -380,6 +380,255 @@ window.PORTFOLIO = {
      "thumb": "media/photos/09-venkata-saikumar-tejasri-thumb.jpg",
      "w": 1920,
      "h": 2400
+    }
+   ],
+   "folders": [
+    {
+     "name": "Charan & Apoorva Wedding",
+     "slug": "photos/charan-apoorva-wedding",
+     "cover": "media/photos/charan-apoorva-wedding/cover.jpg",
+     "items": [
+      {
+       "type": "photo",
+       "title": "01 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/01-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/01-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "02 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/02-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/02-charan-apoorva-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "03 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/03-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/03-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "04 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/04-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/04-charan-apoorva-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "05 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/05-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/05-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "06 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/06-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/06-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "07 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/07-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/07-charan-apoorva-thumb.jpg",
+       "w": 1801,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "08 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/08-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/08-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "09 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/09-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/09-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "10 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/10-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/10-charan-apoorva-thumb.jpg",
+       "w": 1801,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "11 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/11-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/11-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "12 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/12-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/12-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "13 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/13-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/13-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "14 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/14-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/14-charan-apoorva-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "15 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/15-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/15-charan-apoorva-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "16 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/16-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/16-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "17 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/17-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/17-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "18 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/18-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/18-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "19 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/19-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/19-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1502
+      },
+      {
+       "type": "photo",
+       "title": "20 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/20-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/20-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "21 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/21-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/21-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "22 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/22-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/22-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "23 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/23-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/23-charan-apoorva-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "24 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/24-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/24-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1572
+      },
+      {
+       "type": "photo",
+       "title": "25 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/25-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/25-charan-apoorva-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "26 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/26-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/26-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "27 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/27-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/27-charan-apoorva-thumb.jpg",
+       "w": 1600,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "28 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/28-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/28-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "29 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/29-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/29-charan-apoorva-thumb.jpg",
+       "w": 2400,
+       "h": 1801
+      },
+      {
+       "type": "photo",
+       "title": "30 Charan & Apoorva",
+       "src": "media/photos/charan-apoorva-wedding/30-charan-apoorva.jpg",
+       "thumb": "media/photos/charan-apoorva-wedding/30-charan-apoorva-thumb.jpg",
+       "w": 1801,
+       "h": 2400
+      }
+     ]
     }
    ]
   },
