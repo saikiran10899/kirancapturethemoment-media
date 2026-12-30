@@ -2719,6 +2719,101 @@ window.PORTFOLIO = {
      ]
     },
     {
+     "name": "Pravahika Haldi Photos",
+     "slug": "photos/pravahika-haldi-photos",
+     "cover": "media/photos/pravahika-haldi-photos/cover.jpg",
+     "items": [
+      {
+       "type": "photo",
+       "title": "01 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/01-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/01-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "02 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/02-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/02-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "03 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/03-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/03-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "04 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/04-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/04-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "05 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/05-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/05-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "06 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/06-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/06-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "07 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/07-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/07-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "08 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/08-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/08-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "09 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/09-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/09-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "10 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/10-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/10-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      },
+      {
+       "type": "photo",
+       "title": "11 Pravahika Haldi",
+       "src": "media/photos/pravahika-haldi-photos/11-pravahika-haldi.jpg",
+       "thumb": "media/photos/pravahika-haldi-photos/11-pravahika-haldi-thumb.jpg",
+       "w": 1920,
+       "h": 2400
+      }
+     ]
+    },
+    {
      "name": "Rana & Veena Wedding",
      "slug": "photos/rana-veena-wedding",
      "cover": "media/photos/rana-veena-wedding/cover.jpg",
