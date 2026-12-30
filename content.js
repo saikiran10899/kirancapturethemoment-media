@@ -89,6 +89,15 @@ window.PORTFOLIO = {
     },
     {
      "type": "video",
+     "title": "Prem Kumar & Megana - Sangeet Teaser",
+     "src": "media/wedding-teasers/prem-kumar-megana-sangeet-teaser.mp4",
+     "thumb": "media/wedding-teasers/prem-kumar-megana-sangeet-teaser-poster.jpg",
+     "w": 3840,
+     "h": 2160,
+     "duration": 168
+    },
+    {
+     "type": "video",
      "title": "Sindhu & Harsha - Wedding Teaser",
      "src": "media/wedding-teasers/sindhu-harsha-wedding-teaser.mp4",
      "thumb": "media/wedding-teasers/sindhu-harsha-wedding-teaser-poster.jpg",
