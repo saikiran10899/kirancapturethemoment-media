@@ -98,6 +98,24 @@ window.PORTFOLIO = {
     },
     {
      "type": "video",
+     "title": "Shwetha & Hemanth - Haldi Teaser",
+     "src": "media/wedding-teasers/shwetha-hemanth-haldi-teaser.mp4",
+     "thumb": "media/wedding-teasers/shwetha-hemanth-haldi-teaser-poster.jpg",
+     "w": 3840,
+     "h": 2160,
+     "duration": 242
+    },
+    {
+     "type": "video",
+     "title": "Shwetha & Hemanth - Sangeet Teaser",
+     "src": "media/wedding-teasers/shwetha-hemanth-sangeet-teaser.mp4",
+     "thumb": "media/wedding-teasers/shwetha-hemanth-sangeet-teaser-poster.jpg",
+     "w": 3840,
+     "h": 2160,
+     "duration": 186
+    },
+    {
+     "type": "video",
      "title": "Sindhu & Harsha - Wedding Teaser",
      "src": "media/wedding-teasers/sindhu-harsha-wedding-teaser.mp4",
      "thumb": "media/wedding-teasers/sindhu-harsha-wedding-teaser-poster.jpg",
