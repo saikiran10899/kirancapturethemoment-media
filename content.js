@@ -4977,6 +4977,117 @@ window.PORTFOLIO = {
        "h": 1200
       }
      ]
+    },
+    {
+     "name": "Sonali & Max Wedding",
+     "slug": "photos/sonali-max-wedding",
+     "cover": "media/photos/sonali-max-wedding/cover.jpg",
+     "items": [
+      {
+       "type": "photo",
+       "title": "01 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/01-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/01-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "02 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/02-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/02-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "03 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/03-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/03-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "04 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/04-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/04-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "05 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/05-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/05-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "06 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/06-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/06-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "07 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/07-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/07-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "08 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/08-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/08-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "09 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/09-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/09-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "10 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/10-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/10-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "11 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/11-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/11-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "12 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/12-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/12-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      },
+      {
+       "type": "photo",
+       "title": "13 Sonali & Max",
+       "src": "media/photos/sonali-max-wedding/13-sonali-max.jpg",
+       "thumb": "media/photos/sonali-max-wedding/13-sonali-max-thumb.jpg",
+       "w": 1280,
+       "h": 1600
+      }
+     ]
     }
    ]
   },
